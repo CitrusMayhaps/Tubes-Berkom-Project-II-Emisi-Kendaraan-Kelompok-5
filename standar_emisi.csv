@@ -1,0 +1,32 @@
+kategori,bahan_bakar,tahun_min,tahun_max,jenis_mesin,jbb_group,co_max,hc_max,opasitas_max,metode_uji
+M,Bensin,1900,2006,SEMUA,TIDAK_BERLAKU,4,1000,,Idle
+M,Bensin,2007,2018,SEMUA,TIDAK_BERLAKU,1,150,,Idle
+M,Bensin,2019,2100,SEMUA,TIDAK_BERLAKU,0.5,100,,Idle
+N,Bensin,1900,2006,SEMUA,TIDAK_BERLAKU,4,1100,,Idle
+N,Bensin,2007,2018,SEMUA,TIDAK_BERLAKU,1,200,,Idle
+N,Bensin,2019,2100,SEMUA,TIDAK_BERLAKU,0.5,150,,Idle
+O,Bensin,1900,2006,SEMUA,TIDAK_BERLAKU,4,1100,,Idle
+O,Bensin,2007,2018,SEMUA,TIDAK_BERLAKU,1,200,,Idle
+O,Bensin,2019,2100,SEMUA,TIDAK_BERLAKU,0.5,150,,Idle
+M,Diesel,1900,2009,SEMUA,MAKS_3_5,,,65,Akselerasi bebas
+M,Diesel,2010,2021,SEMUA,MAKS_3_5,,,40,Akselerasi bebas
+M,Diesel,2022,2100,SEMUA,MAKS_3_5,,,30,Akselerasi bebas
+M,Diesel,1900,2009,SEMUA,LEBIH_3_5,,,65,Akselerasi bebas
+M,Diesel,2010,2021,SEMUA,LEBIH_3_5,,,40,Akselerasi bebas
+M,Diesel,2022,2100,SEMUA,LEBIH_3_5,,,35,Akselerasi bebas
+N,Diesel,1900,2009,SEMUA,MAKS_3_5,,,65,Akselerasi bebas
+N,Diesel,2010,2021,SEMUA,MAKS_3_5,,,40,Akselerasi bebas
+N,Diesel,2022,2100,SEMUA,MAKS_3_5,,,30,Akselerasi bebas
+N,Diesel,1900,2009,SEMUA,LEBIH_3_5,,,65,Akselerasi bebas
+N,Diesel,2010,2021,SEMUA,LEBIH_3_5,,,40,Akselerasi bebas
+N,Diesel,2022,2100,SEMUA,LEBIH_3_5,,,35,Akselerasi bebas
+O,Diesel,1900,2009,SEMUA,MAKS_3_5,,,65,Akselerasi bebas
+O,Diesel,2010,2021,SEMUA,MAKS_3_5,,,40,Akselerasi bebas
+O,Diesel,2022,2100,SEMUA,MAKS_3_5,,,30,Akselerasi bebas
+O,Diesel,1900,2009,SEMUA,LEBIH_3_5,,,65,Akselerasi bebas
+O,Diesel,2010,2021,SEMUA,LEBIH_3_5,,,40,Akselerasi bebas
+O,Diesel,2022,2100,SEMUA,LEBIH_3_5,,,35,Akselerasi bebas
+L,Bensin,1900,2009,2 langkah,TIDAK_BERLAKU,4.5,6000,,Idle
+L,Bensin,1900,2009,4 langkah,TIDAK_BERLAKU,5.5,2200,,Idle
+L,Bensin,2010,2016,SEMUA,TIDAK_BERLAKU,4,1800,,Idle
+L,Bensin,2017,2100,SEMUA,TIDAK_BERLAKU,3,1000,,Idle
